@@ -533,6 +533,10 @@ body.lang-en .lang-btn .lang-en {
   border-bottom: 2px dashed #000;
   padding-bottom: 0.75rem;
   text-align: left;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
 }
 
 .work-role-exhibit p {
@@ -561,7 +565,7 @@ body.lang-en .lang-btn .lang-en {
   line-height: 1.6;
   font-weight: 700;
   text-align: left;
-  min-height: 130px; /* 説明文の高さを揃えて、閉じているときのボタン位置を統一 */
+  min-height: 225px; /* 説明文の最小高さを十分に確保し、ボタン位置を完璧に統一 */
 }
 
 .work-action {
@@ -1771,10 +1775,11 @@ footer p {
   text-align: left;
 }
 
-/* アコーディオンのある1行目のカードのみ個別で配置をstartにして、展開時に隣を引き伸ばさないようにする */
+/* アコーディオンのある1行目のカードのみ個別で配置をstartにして、展開時に隣を引き伸ばさないようにしつつ、閉じている状態での高さを揃える */
 .trends-grid > .trend-card:nth-child(1),
 .trends-grid > .trend-card:nth-child(2) {
   align-self: start;
+  min-height: 240px;
 }
 
 .trend-card {
@@ -2065,6 +2070,11 @@ footer p {
   .works-grid {
     grid-template-columns: 1fr;
     gap: 2rem;
+  }
+
+  .work-desc,
+  .work-role-exhibit {
+    min-height: auto;
   }
 
   /* フッターのモバイル対応 */
