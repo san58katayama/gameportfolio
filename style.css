@@ -234,13 +234,13 @@ body.lang-en .lang-btn .lang-en {
    Hero Section
    ========================================================================== */
 .hero-section {
-  min-height: 100vh;
+  min-height: 82vh;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 4rem;
   position: relative;
-  padding: 8rem 2rem 4rem;
+  padding: 8rem 2rem 5rem;
   max-width: 1200px;
   margin: 0 auto;
 }
@@ -253,7 +253,7 @@ body.lang-en .lang-btn .lang-en {
 }
 
 .hero-image-container {
-  flex: 0.8;
+  flex: 0.9;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -262,8 +262,8 @@ body.lang-en .lang-btn .lang-en {
 
 .hero-image-card {
   width: 100%;
-  max-width: 360px;
-  aspect-ratio: 9 / 16;
+  max-width: 350px;
+  aspect-ratio: 3 / 4;
   border: var(--border-thick);
   box-shadow: var(--shadow-lg);
   background: #fff;
@@ -281,6 +281,7 @@ body.lang-en .lang-btn .lang-en {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 40%;
   display: block;
 }
 
@@ -322,7 +323,7 @@ body.lang-en .lang-btn .lang-en {
 .hero-content p {
   font-size: 1.05rem;
   color: var(--text-sub);
-  margin-bottom: 3rem;
+  margin-bottom: 0;
   line-height: 1.8;
   font-weight: 700;
   background: rgba(255,255,255,0.7);
@@ -465,9 +466,9 @@ body.lang-en .lang-btn .lang-en {
 .works-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-  gap: 3rem;
-  text-align: left; /* グリッド内部を左揃えに */
-  align-items: start; /* アコーディオン展開時に隣のカードを引き伸ばさない */
+  gap: 2.5rem;
+  text-align: center;
+  align-items: stretch;
 }
 
 .work-card {
@@ -479,17 +480,24 @@ body.lang-en .lang-btn .lang-en {
   box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
+  cursor: pointer;
 }
 
 .work-card:hover {
   transform: translate(4px, 4px);
   box-shadow: var(--shadow-hover);
+  background: #fffdf0;
+}
+
+.work-card:focus-visible {
+  outline: 4px solid var(--accent);
+  outline-offset: 4px;
 }
 
 .work-img-wrapper {
   position: relative;
   width: 100%;
-  height: 220px;
+  height: 200px;
   overflow: hidden;
   border-bottom: var(--border);
   flex-shrink: 0;
@@ -502,30 +510,81 @@ body.lang-en .lang-btn .lang-en {
   transition: var(--transition);
 }
 
+#recoil-flight .work-img-wrapper {
+  background: #ffffff;
+}
+
+#recoil-flight .work-img-wrapper img {
+  object-fit: contain;
+  padding: 10px;
+}
+
+#pasta .work-img-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: -12px;
+  background: url('assets/game_pasta.jpg') center / cover no-repeat;
+  filter: blur(10px) brightness(0.95);
+  z-index: 0;
+}
+
+#pasta .work-img-wrapper img {
+  position: relative;
+  z-index: 1;
+  object-fit: contain;
+}
+
 .work-info {
-  padding: 1.5rem;
+  padding: 1.1rem 1.25rem 1.25rem;
   flex-grow: 1;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
 }
 
 .work-tag {
   font-family: var(--font-comic);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   color: var(--accent);
   letter-spacing: 1.5px;
   display: block;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.15rem;
   text-transform: uppercase;
 }
 
 .work-info h3 {
-  font-family: var(--font-comic);
-  font-size: 1.8rem;
-  font-weight: 800;
-  margin-bottom: 0.75rem;
+  font-family: var(--font-base);
+  font-size: 1.25rem;
+  font-weight: 900;
+  margin-bottom: 0.35rem;
   color: var(--text-main);
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
+  line-height: 1.35;
+}
+
+/* カード一覧ではサムネイル＋タイトルアイコンのみ表示し、詳細はモーダルで表示 */
+.works-grid .work-role-exhibit,
+.works-grid .work-desc,
+.works-grid .work-details,
+.works-grid .work-action {
+  display: none;
+}
+
+.work-card-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: auto;
+  padding: 4px 12px;
+  background: var(--secondary);
+  border: 2px solid #000;
+  box-shadow: 2px 2px 0px #000;
+  font-size: 0.78rem;
+  font-weight: 900;
+  color: #000;
+  border-radius: 3px;
 }
 
 .work-role-exhibit {
@@ -579,6 +638,13 @@ body.lang-en .lang-btn .lang-en {
   padding: 10px 20px;
   font-size: 1.1rem;
   text-align: center;
+}
+
+.btn-coming-soon {
+  cursor: default;
+  pointer-events: none;
+  background: #f3f1e8;
+  color: var(--text-sub);
 }
 
 /* ==========================================================================
@@ -1177,8 +1243,6 @@ body.lang-en .lang-btn .lang-en {
   }
 }
 
-
-
 .skills-list-compact {
   display: flex;
   flex-direction: column;
@@ -1603,7 +1667,7 @@ footer p {
 
 .events-collage {
   position: relative;
-  height: 520px;
+  height: 1160px;
   width: 100%;
 }
 
@@ -1612,10 +1676,11 @@ footer p {
   background: #fff;
   border: var(--border-thick);
   box-shadow: var(--shadow-sm);
-  padding: 10px 10px 30px 10px;
+  padding: 10px 10px 26px 10px;
   transition: var(--transition);
   overflow: hidden;
-  max-width: 280px;
+  width: 52%;
+  max-width: 275px;
 }
 
 .collage-card img {
@@ -1624,6 +1689,10 @@ footer p {
   object-fit: cover;
   border: 2px solid #000;
   display: block;
+}
+
+.collage-card img.collage-img-top {
+  object-position: center 22%;
 }
 
 .collage-caption {
@@ -1637,22 +1706,50 @@ footer p {
 
 .collage-card.card1 {
   top: 10px;
-  left: 10px;
-  transform: rotate(-4deg);
-  z-index: 3;
+  left: 5px;
+  transform: rotate(-3.5deg);
+  z-index: 7;
 }
 
 .collage-card.card2 {
-  top: 130px;
-  right: 10px;
+  top: 145px;
+  right: 5px;
   transform: rotate(3deg);
-  z-index: 2;
+  z-index: 6;
 }
 
 .collage-card.card3 {
-  bottom: 20px;
-  left: 40px;
-  transform: rotate(-1.5deg);
+  top: 300px;
+  left: 15px;
+  transform: rotate(-2deg);
+  z-index: 5;
+}
+
+.collage-card.card4 {
+  top: 445px;
+  right: 10px;
+  transform: rotate(2.5deg);
+  z-index: 4;
+}
+
+.collage-card.card5 {
+  top: 600px;
+  left: 5px;
+  transform: rotate(-3deg);
+  z-index: 3;
+}
+
+.collage-card.card6 {
+  top: 745px;
+  right: 5px;
+  transform: rotate(2deg);
+  z-index: 2;
+}
+
+.collage-card.card7 {
+  top: 895px;
+  left: 35px;
+  transform: rotate(-2deg);
   z-index: 1;
 }
 
@@ -2055,10 +2152,6 @@ footer p {
     transform: none !important;
     max-width: 280px !important;
     width: 100%;
-  }
-
-  .collage-card:hover {
-    transform: scale(1.03) !important;
   }
 
   .trends-grid {
@@ -2635,6 +2728,214 @@ footer p {
 
 .document-thumbnail-container.no-hover:hover .document-thumbnail {
   transform: none;
+}
+
+/* ==========================================================================
+   Main Section Tabs (自己紹介 / ゲーム制作 / イベント実績)
+   ========================================================================== */
+.portfolio-tabs-area {
+  position: relative;
+}
+
+.main-tabs-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem 0.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.main-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  flex: 1 1 215px;
+  max-width: 265px;
+  padding: 18px 24px;
+  background: #ffffff;
+  color: var(--text-main);
+  border: var(--border-thick);
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+  font-family: var(--font-base);
+  font-size: 1.25rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.main-tab-btn .material-symbols-outlined {
+  font-size: 1.7rem;
+  color: var(--primary);
+}
+
+.daily-recent {
+  margin-top: 5.5rem;
+  padding-top: 4.5rem;
+  border-top: 4px dashed #000000;
+}
+
+.main-tab-btn:hover {
+  background: #fff7c2;
+  transform: translate(-2px, -2px);
+  box-shadow: 10px 10px 0px #000000;
+}
+
+.main-tab-btn.active {
+  background: var(--secondary);
+  color: #000000;
+  transform: translate(3px, 3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.portfolio-tabs-area > .section-container {
+  padding-top: 4rem;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+  animation: tabFadeIn 0.25s ease;
+}
+
+@keyframes tabFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================================================
+   Work Detail Modal Styles
+   ========================================================================== */
+.work-modal-content {
+  max-width: 760px;
+}
+
+.work-modal-hero {
+  width: 100%;
+  border: var(--border);
+  box-shadow: var(--shadow-sm);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  background: #fff;
+}
+
+.work-modal-hero img {
+  width: 100%;
+  height: auto;
+  max-height: 380px;
+  object-fit: contain;
+  display: block;
+}
+
+.work-modal-header {
+  margin-bottom: 1.25rem;
+}
+
+.work-modal-header .work-tag {
+  margin-bottom: 0.35rem;
+}
+
+.work-modal-header h2 {
+  font-family: var(--font-base);
+  font-size: 1.9rem;
+  font-weight: 900;
+  color: var(--text-main);
+  line-height: 1.3;
+  margin: 0;
+}
+
+#work-modal .work-role-exhibit {
+  min-height: auto;
+  margin-bottom: 1.25rem;
+}
+
+#work-modal .work-desc {
+  min-height: auto;
+  margin-bottom: 1.5rem;
+}
+
+.work-modal-details-box {
+  background: #fdfcf7;
+  border: var(--border);
+  box-shadow: var(--shadow-sm);
+  border-radius: 4px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.75rem;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  font-weight: 700;
+  color: var(--text-sub);
+}
+
+.work-modal-details-box .work-img-container {
+  max-width: 560px;
+  margin: 1.25rem auto 0;
+  border: var(--border);
+  box-shadow: var(--shadow-sm);
+  border-radius: 4px;
+  overflow: hidden;
+  background: #f7f5ee;
+}
+
+.work-modal-details-box .work-img-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#work-modal .work-action {
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .main-tabs-container {
+    padding: 2.5rem 1rem 0;
+    gap: 0.85rem;
+  }
+
+  .main-tab-btn {
+    min-width: 0;
+    flex: 1 1 auto;
+    padding: 14px 18px;
+    font-size: 1.05rem;
+  }
+
+  .main-tab-btn .material-symbols-outlined {
+    font-size: 1.4rem;
+  }
+
+  .works-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .work-img-wrapper {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .modal-body {
+    padding: 3.5rem 1.25rem 1.75rem;
+  }
+
+  .work-modal-header h2 {
+    font-size: 1.45rem;
+  }
 }
 
 

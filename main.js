@@ -13,9 +13,11 @@ const translations = {
     hero_badge:      "GAME PLANNER / ゲームプランナー",
     hero_title:      "<span class='title-line'>発想力で世界を沸かせたい！</span><br><span class='title-line'>ゲームプランナー！</span>",
     hero_desc:       "ゲームの面白さを設計・言語化し、プレイヤーが思わず没頭してしまうような<br>体験づくりに情熱を注いでいます。企画立案からレベルデザイン<br>仕様書作成まで、ゲームの「楽しさ」を追求します。",
-    hero_btn_works:  "作品を見る",
-    hero_btn_about:  "自己紹介",
-    hero_btn_recent: "最近の動向",
+    tab_about:       "自己紹介",
+    tab_works:       "ゲーム制作",
+    tab_events:      "イベント実績",
+    tab_daily:       "日常",
+    work_open_detail: "詳細を見る ▶",
     about_title_sub: "自己紹介",
     about_lead:      "チーム制作、個人制作で修行中！",
     about_p1:        "「面白い」とは何かを考え、遊んでもらうすべての方々にゲームの楽しさを<br>知ってもらうために動きます！",
@@ -65,6 +67,10 @@ const translations = {
     event_caption1:   "BitSummit 2026 ボランティアチーム",
     event_caption2:   "KBS京都「きゅんと！」テレビ出演",
     event_caption3:   "BitSummit 2025 ボランティアチーム",
+    event_caption4:   "SEIKAサブカルフェスタ2026",
+    event_caption5:   "OSAKA INDIE GAMES SUMMIT 2026",
+    event_caption6:   "OPEN GAME FEST2026",
+    event_caption7:   "RTA in biim RTA学祭",
     event_item1:      "OPEN GAME FEST2025<span class=\"event-item-sub\">：ボランティアスタッフ</span>",
     event_item2:      "BitSummit the 13th Summer of Yokai<span class=\"event-item-sub\">：ボランティアスタッフ</span>",
     event_item3:      "大阪・関西万博関西パビリオン京都ゾーン<span class=\"event-item-sub\">：<br>ボランティアスタッフ</span>",
@@ -78,6 +84,12 @@ const translations = {
     event_item11:     "BitSummit PUNCH<span class=\"event-item-sub\">：ボランティアスタッフ：ゲーム展示</span>",
     event_item12:     "ゲームパビリオンjp2026夏<span class=\"event-item-sub\">：ゲーム展示</span>",
     event_item13:     "OPEN GAME FEST2026<span class=\"event-item-sub\">：ゲーム展示</span>",
+    event_item14:     "RTA in biim RTA学祭<span class=\"event-item-sub\">：ゲーム展示</span>",
+    event_item15:     "OSAKA INDIE GAMES SUMMIT 2026<span class=\"event-item-sub\">：ゲーム展示</span>",
+    event_item16:     "京都ゲーム大作戦<span class=\"event-item-sub\">：ゲーム展示</span>",
+    event_item17:     "SEIKAサブカルフェスタ2026<span class=\"event-item-sub\">：ゲーム展示</span>",
+    event_item18:     "神戸ゲームラビリンス2026<span class=\"event-item-sub\">：ゲーム展示</span>",
+    event_item19:     "京まふCREATIVE文化祭<span class=\"event-item-sub\">：ゲーム展示</span>",
     event_summary_title: "💡 イベントを経験して",
     event_summary_bubble: "面白さと楽しさを<br>追求するために！",
     event_summary_desc: "<span style='display:inline-block;'>お客様がどのジャンルのゲームをプレイするかを注目し流行りを把握</span><br><span style='display:inline-block;'>そして遊んでいただいた反応を見てゲームのブラッシュアップを行い</span><br><span style='display:inline-block;'>翌日につなげる行動力を高めました！</span>",
@@ -85,6 +97,8 @@ const translations = {
     role_label:      "担当:",
     exhibit_label:   "出展:",
     play_btn:        "ゲームをプレイする 🎮",
+    video_btn:       "動画を見る 🎬",
+    coming_soon_btn: "開発中 🚧",
 
     // Harvethm
     work1_tag:       "2D GAME / TEAM",
@@ -149,15 +163,27 @@ const translations = {
     work7_details_summary: "こだわり＆得られた経験",
     work7_details_content: "<div class=\"details-section-title\">💡 こだわり</div><br>ネット社会の今、自己満足なゲームですがネットスラングを使うゲームがなく、気になり制作してみました。知人の声をお借りし楽しく制作できました。<br><br><hr class=\"details-divider\"><br><div class=\"details-section-title experience-title\">🔥 得られた経験</div><br>個人開発が久方ぶりだったのでUnityの基礎を深くまで敷き詰めることが出来ました。集中力が切れないようにスイッチを入れての切り替え意識を高めることが出来ました。",
 
+    // E:den
+    work8_tag:       "HD2D GAME / TEAM",
+    work8_title:     "E:den",
+    work8_role:      "プランナー：企画概要：仕様制作：概要書制作：仕様書制作",
+    work8_exhibit:   "開発中",
+    work8_desc:      "二人で一人の主人公を操作し、<br>歪み始めた日常の謎を追うHD2DホラーADV。<br><br>二つの世界に生じる違和感を探索し、<br>親友との日々に隠された真実と<br>世界の歪みの正体へ迫っていく。",
+    work8_details_summary: "こだわり＆得られた経験",
+    work8_details_content: "<div class=\"details-section-title\">💡 こだわり</div><br>日常と非日常の境界を曖昧にし、プレイヤーが少しずつ違和感や恐怖を感じられる演出にこだわりました。特に、安心できるはずの秘密基地が物語の進行とともに変化していくことで、プレイヤーの予想を裏切り、作品の世界観に引き込めるよう意識しました。<br><br><hr class=\"details-divider\"><br><div class=\"details-section-title experience-title\">🔥 得られた経験</div><br>制作を通して、プレイヤーの視点に立って物語や演出を考える力が身につきました。また、作品のテーマを軸にチームメンバーと意見を出し合い、アイデアを具体的なゲームとして形にしていく企画力やコミュニケーション力を得られました。",
+
+    // パスタの頂
+    work9_tag:       "3D GAME / TEAM",
+    work9_title:     "パスタの頂",
+    work9_role:      "メインプランナー：企画概要：仕様制作：概要書制作：仕様書制作",
+    work9_exhibit:   "開発中",
+    work9_desc:      "『パスタの頂』は、親子で協力しながら山頂を目指す、見下ろし型の3Dアクションゲームです。小麦の精霊となったプレイヤーが、さまざまな障害物や仕掛けを乗り越えながら、パスタを鍋火山へ届けることを目指します。パスタごとに異なる特徴を活かした攻略や、2人で協力するギミックが特徴です。",
+    work9_details_summary: "こだわり＆得られた経験",
+    work9_details_content: "<div class=\"details-section-title\">💡 こだわり</div><br>本作では、親子が自然と会話しながら楽しめるゲーム体験にこだわりました。特に、2人で協力することで突破できるギミックや、パスタごとの特徴を活かした攻略方法を考案しました。また、失敗しても何度も挑戦したくなるように、プレイヤーにとって不利なだけではなく、利用することで有利になる仕掛けも意識して設計しました。<br><br><hr class=\"details-divider\"><br><div class=\"details-section-title experience-title\">🔥 得られた経験</div><br>チームでのゲーム制作を通して、プレイヤー目線でゲームの面白さや遊びやすさを考える重要性を学びました。実際に試遊会で子どもから大人まで幅広い方に遊んでもらい、プレイヤーの反応や意見をもとに改善点を発見する経験ができました。また、企画したアイデアをチームメンバーと共有し、意見を取り入れながら形にしていくことの難しさと楽しさを学びました。",
+
     // Recent Activity
     recent_title_sub: "最近の動向",
     recent_status:   "コツコツ頑張ってます！",
-    recent_item1_title: "Godotエンジンの勉強会に参加しました！",
-    recent_item1_desc: "初めて触るエンジンだったのですが丁寧に教えていただき興味を持ち現在進行形でゲーム制作を行っております！",
-    recent_item2_title: "サークル活動のJAMに参加中！",
-    recent_item2_desc: "ゲーム制作サークル「ハイミント」の仲間たちと共同で、企画から実装まで役割を分担して制作中です！",
-    recent_item2_summary: "得られたこと",
-    recent_item2_details: "後輩育成の場やサークル活動を通じて、メンバーをどう動かし、経験をしてもらうかを考え実行できる<br>能力を高めることができました！",
     recent_item3_title: "展示した作品が掲載されました！",
     recent_item3_desc: "OPEN GAME FEST 2026にて展示したリコイルフライトがゲームメーカーズ様のイベントレポートに掲載されました！",
     recent_item3_btn:  "掲載記事を見る 🔗",
@@ -181,9 +207,11 @@ const translations = {
     hero_badge:      "GAME PLANNER",
     hero_title:      "<span class='title-line'>Beyond Limits,</span><br><span class='title-line'>The Ultimate Game Experience.</span>",
     hero_desc:       "Passionate about designing and articulating what makes games fun — from concept planning and level design to writing specifications that help teams deliver their best work.",
-    hero_btn_works:  "View Works",
-    hero_btn_about:  "About Me",
-    hero_btn_recent: "Recent Activity",
+    tab_about:       "About Me",
+    tab_works:       "Works",
+    tab_events:      "Events",
+    tab_daily:       "Daily Life",
+    work_open_detail: "View Details ▶",
     about_title_sub: "Introduction",
     about_lead:      "Training hard in team and solo game development!",
     about_p1:        "I always think about what makes games 'fun' and strive to share that joy with every player.",
@@ -233,6 +261,10 @@ const translations = {
     event_caption1:   "BitSummit 2026 Volunteer Team",
     event_caption2:   "KBS Kyoto 'Kyunto!' TV Appearance",
     event_caption3:   "BitSummit 2025 Volunteer Team",
+    event_caption4:   "SEIKA Subculture Festival 2026",
+    event_caption5:   "OSAKA INDIE GAMES SUMMIT 2026",
+    event_caption6:   "OPEN GAME FEST 2026",
+    event_caption7:   "RTA in biim RTA Gakusai",
     event_item1:      "OPEN GAME FEST 2025<span class=\"event-item-sub\">: Volunteer Staff</span>",
     event_item2:      "BitSummit the 13th Summer of Yokai<span class=\"event-item-sub\">: Volunteer Staff</span>",
     event_item3:      "Expo 2025 Osaka Kyoto Pavilion<span class=\"event-item-sub\">:<br>Volunteer Staff</span>",
@@ -246,6 +278,12 @@ const translations = {
     event_item11:     "BitSummit PUNCH<span class=\"event-item-sub\">: Volunteer Staff & Game Exhibition</span>",
     event_item12:     "Game Pavilion jp 2026 Summer<span class=\"event-item-sub\">: Game Exhibition</span>",
     event_item13:     "OPEN GAME FEST 2026<span class=\"event-item-sub\">: Game Exhibition</span>",
+    event_item14:     "RTA in biim RTA Gakusai<span class=\"event-item-sub\">: Game Exhibition</span>",
+    event_item15:     "OSAKA INDIE GAMES SUMMIT 2026<span class=\"event-item-sub\">: Game Exhibition</span>",
+    event_item16:     "Kyoto Game Daisakusen<span class=\"event-item-sub\">: Game Exhibition</span>",
+    event_item17:     "SEIKA Subculture Festival 2026<span class=\"event-item-sub\">: Game Exhibition</span>",
+    event_item18:     "Kobe Game Labyrinth 2026<span class=\"event-item-sub\">: Game Exhibition</span>",
+    event_item19:     "KYOMAF CREATIVE Cultural Festival<span class=\"event-item-sub\">: Game Exhibition</span>",
     event_summary_title: "💡 What I Gained from Event Experiences",
     event_summary_bubble: "To pursue fun and enjoyment!",
     event_summary_desc: "By participating in events, I observed player preferences to grasp trends,<br>brushed up games based on their reactions,<br>and gained the drive to implement improvements by the very next day!",
@@ -253,6 +291,8 @@ const translations = {
     role_label:      "Role:",
     exhibit_label:   "Exhibited:",
     play_btn:        "Play Game 🎮",
+    video_btn:       "Watch Video 🎬",
+    coming_soon_btn: "In Development 🚧",
 
     // Harvethm
     work1_tag:       "2D GAME / TEAM",
@@ -317,15 +357,27 @@ const translations = {
     work7_details_summary: "My Focus & Experience",
     work7_details_content: "<div class=\"details-section-title\">💡 My Focus</div><br>In today's internet society, I realized there weren't many games centered on internet slang, so I decided to create one. Borrowing a friend's voice made development really fun!<br><br><hr class=\"details-divider\"><br><div class=\"details-section-title experience-title\">🔥 Experience Gained</div><br>Since it had been a while since my last solo development, I was able to deeply solidify my Unity fundamentals and practice maintaining strong focus and switching gears efficiently.",
 
+    // E:den
+    work8_tag:       "HD2D GAME / TEAM",
+    work8_title:     "E:den",
+    work8_role:      "Planner, Concept Design, Game Spec, Concept & Spec Writer",
+    work8_exhibit:   "In Development",
+    work8_desc:      "An HD2D horror adventure game where two players control a single protagonist to uncover the mysteries of an everyday life beginning to distort.<br><br>Explore the anomalies arising between two worlds to uncover the truth hidden in days spent with a best friend and the true nature of the world's distortion.",
+    work8_details_summary: "My Focus & Experience",
+    work8_details_content: "<div class=\"details-section-title\">💡 My Focus</div><br>I focused on blurring the boundary between the ordinary and the extraordinary so players gradually feel unease and dread. In particular, by having the secret base—supposed to be a safe haven—change as the story progresses, I aimed to subvert expectations and draw players deeper into the game's world.<br><br><hr class=\"details-divider\"><br><div class=\"details-section-title experience-title\">🔥 Experience Gained</div><br>Through production, I developed the ability to craft story and presentation from the player's perspective. I also strengthened my planning and communication skills by exchanging ideas with team members around the core theme and turning concepts into a concrete game.",
+
+    // Summit of Pasta (パスタの頂)
+    work9_tag:       "3D GAME / TEAM",
+    work9_title:     "Summit of Pasta",
+    work9_role:      "Main Planner, Concept Design, Game Spec, Concept & Spec Writer",
+    work9_exhibit:   "In Development",
+    work9_desc:      "'Summit of Pasta' is a top-down 3D co-op action game where parents and children work together to reach the mountain peak. Playing as wheat spirits, players overcome various obstacles and gimmicks to deliver pasta to the pot volcano. Features strategies utilizing the unique traits of each pasta type and two-player cooperative gimmicks.",
+    work9_details_summary: "My Focus & Experience",
+    work9_details_content: "<div class=\"details-section-title\">💡 My Focus</div><br>I focused on creating an experience where parents and children naturally converse while playing. In particular, I designed gimmicks that require two-player cooperation and strategies leveraging each pasta's unique traits. To encourage players to keep trying even after failing, I also designed mechanics that aren't purely disadvantageous, but can be used to the player's advantage.<br><br><hr class=\"details-divider\"><br><div class=\"details-section-title experience-title\">🔥 Experience Gained</div><br>Through team development, I learned the importance of thinking about fun and playability from the player's perspective. At playtests with players ranging from children to adults, I gained experience identifying improvements directly from player reactions and feedback. I also experienced both the challenge and joy of sharing concepts with teammates and shaping them together.",
+
     // Recent Activity
     recent_title_sub: "Recent Activity",
     recent_status:   "Working hard every day!",
-    recent_item1_title: "Attended Godot Engine Workshop!",
-    recent_item1_desc: "It was my first time using Godot Engine, but thanks to thorough guidance, I became very interested and am currently developing a game with it!",
-    recent_item2_title: "Participating in Club Game Jam!",
-    recent_item2_desc: "Developing a new game with members of our game creation club 'High Mint', sharing design and development tasks!",
-    recent_item2_summary: "What I Gained",
-    recent_item2_details: "I improved my ability to lead people and help them gain valuable experience,<br>both in a mentoring environment for juniors and within our circle!",
     recent_item3_title: "Exhibited Work Featured in Media!",
     recent_item3_desc: "Recoil Flight, exhibited at OPEN GAME FEST 2026, was featured in Game Makers' event report article!",
     recent_item3_btn:  "View Article 🔗",
@@ -341,6 +393,7 @@ const translations = {
 };
 
 let currentLang = 'ja';
+let activeWorkCard = null;
 
 function applyLanguage(lang) {
   currentLang = lang;
@@ -360,6 +413,11 @@ function applyLanguage(lang) {
   // ボタンのハイライト切り替え
   document.body.classList.toggle('lang-ja', lang === 'ja');
   document.body.classList.toggle('lang-en', lang === 'en');
+
+  // モーダルが開いていれば表示内容も現在の言語に再同期
+  if (activeWorkCard) {
+    renderWorkModal(activeWorkCard);
+  }
 }
 
 // 初期状態
@@ -413,6 +471,7 @@ window.addEventListener('scroll', () => {
   const scrollPosition = window.scrollY + 200;
 
   sections.forEach(section => {
+    if (section.offsetHeight === 0) return;
     const sectionTop = section.offsetTop;
     const sectionHeight = section.clientHeight;
     
@@ -427,6 +486,195 @@ window.addEventListener('scroll', () => {
       link.classList.add('active');
     }
   });
+});
+
+/* ==========================================================================
+   Main Section Tabs (自己紹介 / ゲーム制作 / イベント実績)
+   ========================================================================== */
+const mainTabBtns = document.querySelectorAll('.main-tab-btn');
+const mainTabPanels = document.querySelectorAll('.tab-panel');
+const mainTabsArea = document.getElementById('main-tabs');
+
+function switchMainTab(tabId) {
+  mainTabBtns.forEach(btn => {
+    const isActive = btn.dataset.tab === tabId;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-selected', String(isActive));
+  });
+
+  mainTabPanels.forEach(panel => {
+    panel.classList.toggle('active', panel.id === tabId);
+  });
+}
+
+function scrollToTabsArea() {
+  if (!mainTabsArea) return;
+  const header = document.querySelector('header');
+  const headerHeight = header ? header.offsetHeight : 0;
+  const top = mainTabsArea.getBoundingClientRect().top + window.scrollY - headerHeight;
+  window.scrollTo({ top, behavior: 'smooth' });
+}
+
+mainTabBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    switchMainTab(btn.dataset.tab);
+  });
+});
+
+// タブ内セクションや個別作品へのアンカーリンク操作をタブ切り替えに連動
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  const targetId = link.getAttribute('href').slice(1);
+  if (targetId === 'about' || targetId === 'works' || targetId === 'events' || targetId === 'daily') {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      switchMainTab(targetId);
+      scrollToTabsArea();
+    });
+  } else if (targetId === 'hobbies' || targetId === 'recent') {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      switchMainTab('daily');
+      if (targetId === 'hobbies') {
+        scrollToTabsArea();
+      } else {
+        const el = document.getElementById(targetId);
+        if (el) {
+          const header = document.querySelector('header');
+          const headerHeight = header ? header.offsetHeight : 0;
+          const top = el.getBoundingClientRect().top + window.scrollY - headerHeight;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      }
+    });
+  } else if (targetId) {
+    const targetCard = document.querySelector(`.works-grid .work-card#${CSS.escape(targetId)}`);
+    if (targetCard) {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        switchMainTab('works');
+        scrollToTabsArea();
+        openWorkModal(targetCard);
+      });
+    }
+  }
+});
+
+// URLハッシュ指定で開かれた場合も対象タブをアクティブ化
+const initialHash = window.location.hash.slice(1);
+if (initialHash === 'about' || initialHash === 'works' || initialHash === 'events' || initialHash === 'daily') {
+  switchMainTab(initialHash);
+} else if (initialHash === 'hobbies' || initialHash === 'recent') {
+  switchMainTab('daily');
+}
+
+/* ==========================================================================
+   Work Icon Cards & Detail Modal
+   ========================================================================== */
+const workModal = document.getElementById('work-modal');
+const workModalBody = document.getElementById('work-modal-body');
+const workModalClose = document.getElementById('work-modal-close');
+
+function renderWorkModal(card) {
+  if (!workModalBody || !card) return;
+
+  const imgEl = card.querySelector('.work-img-wrapper img');
+  const tagEl = card.querySelector('.work-tag');
+  const titleEl = card.querySelector('.work-info h3');
+  const roleExhibitEl = card.querySelector('.work-role-exhibit');
+  const descEl = card.querySelector('.work-desc');
+  const detailsContentEl = card.querySelector('.work-details-content');
+  const actionEl = card.querySelector('.work-action');
+
+  const imgHtml = imgEl
+    ? `<div class="work-modal-hero"><img src="${imgEl.getAttribute('src')}" alt="${imgEl.getAttribute('alt') || ''}"></div>`
+    : '';
+  const tagHtml = tagEl ? `<span class="work-tag">${tagEl.innerHTML}</span>` : '';
+  const titleHtml = titleEl ? `<h2 id="work-modal-title">${titleEl.innerHTML}</h2>` : '';
+  const roleExhibitHtml = roleExhibitEl ? `<div class="work-role-exhibit">${roleExhibitEl.innerHTML}</div>` : '';
+  const descHtml = descEl ? `<p class="work-desc">${descEl.innerHTML}</p>` : '';
+  const detailsHtml = detailsContentEl
+    ? `<div class="work-modal-details-box">${detailsContentEl.innerHTML}</div>`
+    : '';
+  const actionHtml = actionEl ? `<div class="work-action">${actionEl.innerHTML}</div>` : '';
+
+  workModalBody.innerHTML = `
+    ${imgHtml}
+    <div class="work-modal-header">
+      ${tagHtml}
+      ${titleHtml}
+    </div>
+    ${roleExhibitHtml}
+    ${descHtml}
+    ${detailsHtml}
+    ${actionHtml}
+  `;
+}
+
+function openWorkModal(card) {
+  if (!workModal || !card) return;
+  activeWorkCard = card;
+  renderWorkModal(card);
+  workModal.classList.add('active');
+  workModal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  if (workModalClose) {
+    workModalClose.focus();
+  }
+}
+
+function closeWorkModal() {
+  if (!workModal) return;
+  workModal.classList.remove('active');
+  workModal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  const lastCard = activeWorkCard;
+  activeWorkCard = null;
+  if (lastCard) {
+    lastCard.focus();
+  }
+}
+
+document.querySelectorAll('.works-grid .work-card').forEach(card => {
+  card.setAttribute('role', 'button');
+  card.setAttribute('tabindex', '0');
+
+  const infoEl = card.querySelector('.work-info');
+  if (infoEl && !infoEl.querySelector('.work-card-hint')) {
+    const hint = document.createElement('span');
+    hint.className = 'work-card-hint';
+    hint.setAttribute('data-i18n', 'work_open_detail');
+    hint.textContent = translations[currentLang].work_open_detail;
+    infoEl.appendChild(hint);
+  }
+
+  card.addEventListener('click', () => {
+    openWorkModal(card);
+  });
+
+  card.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openWorkModal(card);
+    }
+  });
+});
+
+if (workModalClose) {
+  workModalClose.addEventListener('click', closeWorkModal);
+}
+
+if (workModal) {
+  workModal.addEventListener('click', (e) => {
+    if (e.target === workModal) {
+      closeWorkModal();
+    }
+  });
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && workModal && workModal.classList.contains('active')) {
+    closeWorkModal();
+  }
 });
 
 /* ==========================================================================
